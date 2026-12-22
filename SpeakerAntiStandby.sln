@@ -1,8 +1,12 @@
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpeakerAntiStandby", "src\SpeakerAntiStandby\SpeakerAntiStandby.csproj", "{7A6E4F5A-0E6A-4F5A-9D5F-3D8D7D7D7D7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{596EE33C-2A12-4611-9C88-D2A78AF4EBB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpeakerAntiStandby.CoreTests", "tests\SpeakerAntiStandby.CoreTests\SpeakerAntiStandby.CoreTests.csproj", "{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -14,5 +18,12 @@ Global
 		{7A6E4F5A-0E6A-4F5A-9D5F-3D8D7D7D7D7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7A6E4F5A-0E6A-4F5A-9D5F-3D8D7D7D7D7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7A6E4F5A-0E6A-4F5A-9D5F-3D8D7D7D7D7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4A11EAEC-A9C0-47C2-AF7D-EE50C39A23D2} = {596EE33C-2A12-4611-9C88-D2A78AF4EBB0}
 	EndGlobalSection
 EndGlobal
